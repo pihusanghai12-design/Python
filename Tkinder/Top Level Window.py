@@ -2,9 +2,9 @@ from tkinter import *
 root= Tk()
 
 def open_window():
-    top= TopLevel()
+    top= Toplevel()
     top.title("Top Title Window")
-    top.gemetry('200x200')
+    top.geometry('200x200')
 
     Label(top, text= "Hello World", font= ("Arial", 20),  fg= "blue", padx = 20, pady= 20 ).pack()
 

@@ -32,7 +32,8 @@ entry= Entry(root, font= ("Arial", 20))
 entry.pack(pady= 5)
 
 Button(root, text= "Calculate", command= calculate, font=("Arial", 20), fg= "White", bg= "Green").pack(pady= 20)
-result= Label(root, text= "", font= ("Arial", 20),  fg= "Navy" ).pack(pady= 10)
+result= Label(root, text= "", font= ("Arial", 20),  fg= "Navy" )
+result.pack(pady= 10)
 
 root.mainloop()
 
